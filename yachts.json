@@ -36,7 +36,7 @@
           "time": "13:00",
           "group": "1",
           "berth": "",
-          "captain": "Roberto Damas",
+          "captain": "BOBBY",
           "phone": "3053080730",
           "email": "",
           "dischCaptain": "Augusto Nicolini",
@@ -87,7 +87,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "e749d3a75",
@@ -120,7 +120,7 @@
           "time": "18:30",
           "group": "1",
           "berth": "",
-          "captain": "Hiro Namikawa",
+          "captain": "Hiro Namikawa/SCOTT",
           "phone": "310-200-8720",
           "email": "",
           "dischCaptain": "Masashi Nakagawa",
@@ -162,7 +162,7 @@
           "time": "13:00",
           "group": "2",
           "berth": "",
-          "captain": "",
+          "captain": "Mike",
           "phone": "",
           "email": "",
           "dischCaptain": "",
@@ -171,7 +171,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "8de2ab2d1",
@@ -234,7 +234,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "05901e9e8",
@@ -255,7 +255,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "eaf4142b8",
@@ -276,7 +276,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "aaca04e5e",
@@ -381,7 +381,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "9d8d081e6",
@@ -540,8 +540,8 @@
           "time": "11:30",
           "group": "2",
           "berth": "",
-          "captain": "Tom Jones",
-          "phone": "+1 520-907-9374",
+          "captain": "STEVE",
+          "phone": "",
           "email": "",
           "dischCaptain": "Tom Jones",
           "dischPhone": "+1 520-907-9374",
@@ -582,7 +582,7 @@
           "time": "14:30",
           "group": "2",
           "berth": "",
-          "captain": "Jon Pollack",
+          "captain": "Jon Pollack/BRUCE",
           "phone": "310-350-5925",
           "email": "",
           "dischCaptain": "Jon Pollack",
@@ -624,8 +624,8 @@
           "time": "18:30",
           "group": "2",
           "berth": "",
-          "captain": "Saman Ryan Heidari",
-          "phone": "310-593-3015",
+          "captain": "MARK",
+          "phone": "",
           "email": "",
           "dischCaptain": "Saman Ryan Heidari",
           "dischPhone": "310-593-3015",
