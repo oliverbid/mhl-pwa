@@ -603,16 +603,18 @@
           "time": "16:30",
           "group": "2",
           "berth": "",
-          "captain": "",
-          "phone": "",
+          "captain": "Art Brooks",
+          "phone": "+19496731669",
           "email": "",
           "dischCaptain": "",
           "dischPhone": "",
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": false
+          "status": "",
+          "contacted": false,
+          "agentPhone": "",
+          "notes": ""
         },
         {
           "id": "e6ff336d4",
