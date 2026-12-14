@@ -23,7 +23,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -44,7 +44,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -65,7 +65,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -86,7 +86,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -107,7 +107,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -116,8 +116,8 @@
           "name": "50' VIKING",
           "loadPort": "PEV",
           "dischPort": "YOK",
-          "date": "2026-12-14",
-          "time": "18:30",
+          "date": "2026-12-15",
+          "time": "08:00",
           "group": "1",
           "berth": "",
           "captain": "Hiro Namikawa/SCOTT",
@@ -128,8 +128,10 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": true
+          "status": "",
+          "contacted": true,
+          "agentPhone": "",
+          "notes": ""
         },
         {
           "id": "3d08f4de7",
@@ -149,7 +151,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -170,7 +172,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -191,7 +193,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -212,7 +214,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -242,8 +244,8 @@
           "name": "25' SCOUT ON TRAILER",
           "loadPort": "PEV",
           "dischPort": "LAP",
-          "date": "2026-12-15",
-          "time": "08:00",
+          "date": "2026-12-16",
+          "time": "15:30",
           "group": "1",
           "berth": "",
           "captain": "ALEJANDRO DIAZ",
@@ -254,8 +256,10 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": true
+          "status": "new-schedule",
+          "contacted": true,
+          "agentPhone": "",
+          "notes": ""
         },
         {
           "id": "eaf4142b8",
@@ -327,7 +331,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-15",
-          "time": "13:00",
+          "time": "18:00",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -338,7 +342,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "updated",
           "contacted": true
         },
         {
@@ -348,7 +352,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-15",
-          "time": "14:00",
+          "time": "17:00",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -359,7 +363,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "new-schedule",
           "contacted": true
         },
         {
@@ -443,8 +447,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": false
+          "status": "updated",
+          "contacted": true
         },
         {
           "id": "2f6457373",
@@ -453,7 +457,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-16",
-          "time": "14:30",
+          "time": "14:00",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -464,7 +468,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "new-schedule",
           "contacted": true
         },
         {
