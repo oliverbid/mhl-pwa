@@ -235,7 +235,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -256,7 +256,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "new-schedule",
+          "status": "loaded",
           "contacted": true,
           "agentPhone": "",
           "notes": ""
@@ -363,7 +363,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "new-schedule",
+          "status": "updated",
           "contacted": true
         },
         {
