@@ -624,7 +624,7 @@
           "dischTime": "",
           "agent": "",
           "status": "loaded",
-          "contacted": false,
+          "contacted": true,
           "agentPhone": "",
           "notes": ""
         },
