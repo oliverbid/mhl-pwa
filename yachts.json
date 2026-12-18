@@ -23,8 +23,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "cdebe103a",
@@ -44,8 +44,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "ff836d2b5",
@@ -65,8 +65,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "cf50f3171",
@@ -86,7 +86,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
+          "status": "Scheduled",
           "contacted": true
         },
         {
@@ -107,8 +107,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "9d72b5da3",
@@ -116,8 +116,8 @@
           "name": "50' VIKING",
           "loadPort": "PEV",
           "dischPort": "YOK",
-          "date": "2026-12-15",
-          "time": "08:00",
+          "date": "2026-12-14",
+          "time": "18:30",
           "group": "1",
           "berth": "",
           "captain": "Hiro Namikawa/SCOTT",
@@ -128,10 +128,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "3d08f4de7",
@@ -151,8 +149,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "6a5e89396",
@@ -172,7 +170,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
+          "status": "Scheduled",
           "contacted": true
         },
         {
@@ -193,8 +191,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "4e1be8942",
@@ -214,8 +212,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "027efcb4f",
@@ -235,7 +233,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
+          "status": "Scheduled",
           "contacted": true
         },
         {
@@ -245,7 +243,7 @@
           "loadPort": "PEV",
           "dischPort": "LAP",
           "date": "2026-12-15",
-          "time": "15:30",
+          "time": "08:00",
           "group": "1",
           "berth": "",
           "captain": "ALEJANDRO DIAZ",
@@ -256,10 +254,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": true
         },
         {
           "id": "eaf4142b8",
@@ -279,7 +275,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
+          "status": "Scheduled",
           "contacted": true
         },
         {
@@ -300,8 +296,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "0ad268ddd",
@@ -309,8 +305,8 @@
           "name": "CARPE DIEM",
           "loadPort": "PEV",
           "dischPort": "GOL",
-          "date": "2026-12-16",
-          "time": "08:00",
+          "date": "2026-12-15",
+          "time": "11:00",
           "group": "1",
           "berth": "",
           "captain": "William Swanson",
@@ -321,10 +317,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "f03bdd9a2",
@@ -332,8 +326,8 @@
           "name": "39' CONTENDER",
           "loadPort": "PEV",
           "dischPort": "GOL",
-          "date": "2026-12-16",
-          "time": "09:00",
+          "date": "2026-12-15",
+          "time": "13:00",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -344,10 +338,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "b476c9c0f",
@@ -355,8 +347,8 @@
           "name": "42' STRIKER",
           "loadPort": "PEV",
           "dischPort": "GOL",
-          "date": "2026-12-16",
-          "time": "09:00",
+          "date": "2026-12-15",
+          "time": "14:00",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -367,10 +359,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "1e32d8688",
@@ -390,7 +380,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
+          "status": "Scheduled",
           "contacted": true
         },
         {
@@ -400,7 +390,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-16",
-          "time": "10:00",
+          "time": "08:00",
           "group": "1",
           "berth": "",
           "captain": "Capt. Philippe Chastel",
@@ -411,10 +401,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "cddf02d31",
@@ -423,7 +411,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-16",
-          "time": "11:30",
+          "time": "10:00",
           "group": "1",
           "berth": "",
           "captain": "Ben",
@@ -434,8 +422,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "2e27f5e45",
@@ -444,7 +432,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-16",
-          "time": "15:00",
+          "time": "13:00",
           "group": "1",
           "berth": "",
           "captain": "Will Ochse",
@@ -455,8 +443,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "2f6457373",
@@ -465,7 +453,7 @@
           "loadPort": "PEV",
           "dischPort": "GOL",
           "date": "2026-12-16",
-          "time": "16:00",
+          "time": "14:30",
           "group": "1",
           "berth": "",
           "captain": "",
@@ -476,8 +464,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "2b58a73a9",
@@ -497,8 +485,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "191404a14",
@@ -518,8 +506,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "ebb3206b4",
@@ -539,8 +527,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "5b5b053ab",
@@ -560,8 +548,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "49c9495a8",
@@ -581,8 +569,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "ceb7b9cc0",
@@ -602,8 +590,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "798971a2c",
@@ -615,18 +603,16 @@
           "time": "16:30",
           "group": "2",
           "berth": "",
-          "captain": "Art Brooks",
-          "phone": "+19496731669",
+          "captain": "",
+          "phone": "",
           "email": "",
           "dischCaptain": "",
           "dischPhone": "",
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "e6ff336d4",
@@ -646,8 +632,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "loaded",
-          "contacted": true
+          "status": "Scheduled",
+          "contacted": false
         },
         {
           "id": "ba4f3c2e6",
@@ -790,6 +776,349 @@
           "email": "",
           "dischCaptain": "",
           "dischPhone": "",
+          "dischDate": "",
+          "dischTime": "",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        }
+      ]
+    },
+    {
+      "id": "bbc-seoul",
+      "name": "BBC Seoul",
+      "archived": false,
+      "yachts": [
+        {
+          "id": "baa7d9dbd",
+          "make": "37' ONSLOW BAY",
+          "name": "37' ONSLOW BAY",
+          "loadPort": "GOL",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Ariella Yegudkin",
+          "phone": "+1 (954) 864-7528",
+          "email": "",
+          "dischCaptain": "Ariella Yegudkin",
+          "dischPhone": "+1 (954) 864-7528",
+          "dischDate": "2026-12-21",
+          "dischTime": "09:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "985a177eb",
+          "make": "42' HCB",
+          "name": "NIMBU",
+          "loadPort": "GOL",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "B&B Marine Consultants",
+          "phone": "2775-0838/8729-2224",
+          "email": "",
+          "dischCaptain": "Anthony Anthony Lopez // Scott Stoky",
+          "dischPhone": "2775-0838/8729-2224",
+          "dischDate": "2026-12-21",
+          "dischTime": "09:30",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "d35091920",
+          "make": "42' LUHRS",
+          "name": "42' LUHRS",
+          "loadPort": "GOL",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "",
+          "phone": "",
+          "email": "",
+          "dischCaptain": "",
+          "dischPhone": "",
+          "dischDate": "2026-12-21",
+          "dischTime": "10:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "3d2dd549b",
+          "make": "54' MARK WILLIS",
+          "name": "54' MARK WILLIS",
+          "loadPort": "GOL",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Ariella Yegudkin",
+          "phone": "+1 (954) 864-7528",
+          "email": "",
+          "dischCaptain": "Ariella Yegudkin",
+          "dischPhone": "+1 (954) 864-7528",
+          "dischDate": "2026-12-21",
+          "dischTime": "11:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "9a5403e7b",
+          "make": "34' GAMEFISHER",
+          "name": "HELLRAISER",
+          "loadPort": "LAP",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Ramon / Ty",
+          "phone": "+52 624 1177882/210-854-1579",
+          "email": "",
+          "dischCaptain": "Ty",
+          "dischPhone": "+52 624 1177882/210-854-1579",
+          "dischDate": "2026-12-21",
+          "dischTime": "11:30",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "0227f133d",
+          "make": "30' ROBALO",
+          "name": "REELY HOOKED",
+          "loadPort": "LAP",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Jesus Cota Castro",
+          "phone": "562-417-0850",
+          "email": "",
+          "dischCaptain": "Jesus Cota Castro",
+          "dischPhone": "562-417-0850",
+          "dischDate": "2026-12-21",
+          "dischTime": "12:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "78107be94",
+          "make": "GRAND BANKS 49",
+          "name": "SPLENDOR",
+          "loadPort": "ENS",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Alondre Garcia / BC Connection",
+          "phone": "0052 646 1514314",
+          "email": "",
+          "dischCaptain": "Karen Pierce",
+          "dischPhone": "0052 646 1514314",
+          "dischDate": "2026-12-21",
+          "dischTime": "13:30",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "87d06a2f5",
+          "make": "55' VIKING",
+          "name": "TAG TEAM",
+          "loadPort": "LAP",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Brad Richards",
+          "phone": "941-414-7727",
+          "email": "",
+          "dischCaptain": "Brad Richards",
+          "dischPhone": "941-414-7727",
+          "dischDate": "2026-12-21",
+          "dischTime": "15:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "754247402",
+          "make": "80' AZIMUT",
+          "name": "LIMITLESS",
+          "loadPort": "LAP",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Jesus Cota Castro",
+          "phone": "562-417-0850",
+          "email": "",
+          "dischCaptain": "Jesus Cota Castro",
+          "dischPhone": "562-417-0850",
+          "dischDate": "2026-12-21",
+          "dischTime": "16:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "dc294cda4",
+          "make": "42' ASPEN",
+          "name": "FLYGIRL",
+          "loadPort": "NAN",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Jmes Greeson",
+          "phone": "239-883-8300",
+          "email": "",
+          "dischCaptain": "James Greeson",
+          "dischPhone": "239-883-8300",
+          "dischDate": "2026-12-21",
+          "dischTime": "18:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "a445a7b05",
+          "make": "58' CUSTOM POWERCAT",
+          "name": "LONG WEEKEND",
+          "loadPort": "NAN",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Stephen M Robinson",
+          "phone": "832-654-9064",
+          "email": "",
+          "dischCaptain": "Capt. Don Auburn",
+          "dischPhone": "832-654-9064",
+          "dischDate": "2026-12-21",
+          "dischTime": "18:30",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "289bae1ab",
+          "make": "50' MARITIMO",
+          "name": "OCEANUS",
+          "loadPort": "NAN",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "Mark Impett",
+          "phone": "250 883 6012",
+          "email": "",
+          "dischCaptain": "James Earle",
+          "dischPhone": "250 883 6012",
+          "dischDate": "2026-12-21",
+          "dischTime": "19:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "930c9a8b7",
+          "make": "H4806",
+          "name": "H4806",
+          "loadPort": "KAO",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "",
+          "phone": "",
+          "email": "",
+          "dischCaptain": "",
+          "dischPhone": "",
+          "dischDate": "2026-12-22",
+          "dischTime": "09:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "3ab74282f",
+          "make": "PC60-637",
+          "name": "PC60-637",
+          "loadPort": "KAO",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "",
+          "phone": "",
+          "email": "",
+          "dischCaptain": "",
+          "dischPhone": "",
+          "dischDate": "2026-12-22",
+          "dischTime": "10:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "c0bf1563f",
+          "make": "OR90-115",
+          "name": "OR90-115",
+          "loadPort": "KAO",
+          "dischPort": "PEV",
+          "date": "",
+          "time": "",
+          "group": "1",
+          "berth": "29",
+          "captain": "",
+          "phone": "",
+          "email": "",
+          "dischCaptain": "",
+          "dischPhone": "",
+          "dischDate": "2026-12-22",
+          "dischTime": "11:00",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": false
+        },
+        {
+          "id": "c6c5bc498",
+          "make": "160' HIGH SPEED CREWBOAT",
+          "name": "USNS FAST TEMPO",
+          "loadPort": "NAN",
+          "dischPort": "BAL",
+          "date": "",
+          "time": "",
+          "group": "TBC",
+          "berth": "29",
+          "captain": "Jaison",
+          "phone": "310-438-8084",
+          "email": "",
+          "dischCaptain": "Jaison",
+          "dischPhone": "310-438-8084",
           "dischDate": "",
           "dischTime": "",
           "agent": "",
