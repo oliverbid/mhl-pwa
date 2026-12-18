@@ -1,7 +1,7 @@
 // MHL Load Planner — Service Worker
 // Network-first strategy: always fetches fresh content, falls back to cache offline.
 
-const CACHE = 'mhl-lp-v2';
+const CACHE = 'mhl-lp-v3';
 
 self.addEventListener('install', () => self.skipWaiting());
 
