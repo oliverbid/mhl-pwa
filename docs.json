@@ -4,5 +4,15 @@
       "name": "BBC SEOUL EX LAP GOL 12-12-2026",
       "path": "documents/BBC Seoul/BBC SEOUL EX LAP GOL 12-12-2026.pdf"
     }
+  ],
+  "ocean7-royal": [
+    {
+      "name": "OCEAN7 ROYAL EX PEV 18-12-2026",
+      "path": "documents/Ocean7 Royal/OCEAN7 ROYAL EX PEV 18-12-2026.pdf"
+    },
+    {
+      "name": "OCEAN7_ROYAL_MATERIAL_LIST_18-12-2026",
+      "path": "documents/Ocean7 Royal/OCEAN7_ROYAL_MATERIAL_LIST_18-12-2026.pdf"
+    }
   ]
 }
