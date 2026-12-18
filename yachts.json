@@ -808,7 +808,7 @@
           "dischTime": "09:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "985a177eb",
@@ -871,7 +871,7 @@
           "dischTime": "11:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "9a5403e7b",
@@ -1151,7 +1151,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "f4c7bea0c",
@@ -1307,7 +1307,7 @@
           "loadPort": "PEV",
           "dischPort": "STT",
           "date": "2026-12-20",
-          "time": "20:00",
+          "time": "21:00",
           "group": "1",
           "berth": "",
           "captain": "Felix Rosario",
@@ -1318,7 +1318,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "updated",
           "contacted": false
         },
         {
