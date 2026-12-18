@@ -605,6 +605,9 @@
     .empty-state p { margin: 0 0 20px; font-size: 1rem; }
 
     /* ── Token modal ── */
+    .doc-link { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 10px;
+      border:1px solid #ddd; border-radius:8px; margin-bottom:8px; text-decoration:none; color:inherit; font-size:.9rem; }
+    .doc-link .doc-open { color:var(--accent); font-weight:600; font-size:.8rem; }
     .token-modal-overlay {
       display: none;
       position: fixed;
@@ -768,6 +771,17 @@
   <button class="btn btn-outline btn-sm" id="refreshBtn" onclick="refreshData()" title="Reload latest data from server">&#x27F3; Refresh</button>
   <button class="btn btn-push btn-sm" id="pushBtn" onclick="pushToGitHub()">&#x2191; Push Changes</button>
   <button class="btn btn-primary btn-sm" onclick="openModal()">+ Add Yacht</button>
+</div>
+
+<!-- Documents modal -->
+<div class="token-modal-overlay" id="docsOverlay" onclick="if(event.target===this)closeDocs()">
+  <div class="token-modal">
+    <h3 id="docsTitle">Documents</h3>
+    <div id="docsList"></div>
+    <div class="token-modal-actions" style="margin-top:14px">
+      <button class="btn btn-outline btn-sm" onclick="closeDocs()">Close</button>
+    </div>
+  </div>
 </div>
 
 <!-- Token setup modal -->
@@ -975,6 +989,27 @@
     const archivedIds = getArchivedIds();
     return vessels.map(v => archivedIds.includes(v.id) ? { ...v, archived: true } : v);
   }
+
+  // ── Documents (docs.json: { vesselId: [ {name, path} ] }) ───────────────────
+  let docsIndex = {};
+  async function loadDocsIndex() {
+    try {
+      const r = await fetch('./docs.json?_=' + Date.now());
+      if (r.ok) { docsIndex = await r.json(); localStorage.setItem('mhl-lp-docs', JSON.stringify(docsIndex)); return; }
+    } catch (e) {}
+    try { docsIndex = JSON.parse(localStorage.getItem('mhl-lp-docs') || '{}'); } catch (e) { docsIndex = {}; }
+  }
+  function openDocs() {
+    const v = getActiveVessel(); if (!v) return;
+    const docs = docsIndex[v.id] || [];
+    document.getElementById('docsTitle').textContent = v.name + ' — Documents';
+    document.getElementById('docsList').innerHTML = docs.length
+      ? docs.map(d => `<a class="doc-link" href="${encodeURI(d.path)}" target="_blank" rel="noopener">
+          <span>${esc(d.name)}</span><span class="doc-open">Open</span></a>`).join('')
+      : '<p style="color:var(--muted);font-size:.85rem">No documents for this vessel yet.</p>';
+    document.getElementById('docsOverlay').classList.add('open');
+  }
+  function closeDocs() { document.getElementById('docsOverlay').classList.remove('open'); }
 
   // ── Data loading ─────────────────────────────────────────────────────────────
   async function loadData() {
@@ -1230,6 +1265,7 @@
       <div class="summary-chip"><strong>${total}</strong> yacht${total !== 1 ? 's' : ''}</div>
       <div class="summary-chip" style="color:#2e7d32"><strong>${contacted}</strong> contacted</div>
       ${notYet > 0 ? `<div class="summary-chip" style="color:#c62828"><strong>${notYet}</strong> not yet</div>` : ''}
+      ${v && (docsIndex[v.id] || []).length ? `<button class="btn btn-outline btn-sm" style="margin-left:auto" onclick="openDocs()">Documents (${docsIndex[v.id].length})</button>` : ''}
     `;
   }
 
@@ -1792,7 +1828,7 @@
     btn.disabled = true;
     btn.textContent = '&#x27F3; Refreshing...';
     try {
-      await loadData();
+      await Promise.all([loadData(), loadDocsIndex()]);
       renderVesselBar();
       renderPortBar();
       renderMain();
@@ -1894,7 +1930,7 @@
 
   // ── Boot ──────────────────────────────────────────────────────────────────────
   async function init() {
-    await loadData();
+    await Promise.all([loadData(), loadDocsIndex()]);
     // Select first non-archived vessel by default
     const first = (data.vessels || []).find(v => !v.archived);
     activeVesselId = first ? first.id : null;
