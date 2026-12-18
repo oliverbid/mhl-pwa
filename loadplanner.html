@@ -1270,17 +1270,25 @@
     }
   }
 
+  // A yacht with no load date/time but a discharge date/time is "discharge-only":
+  // fall back to its discharge schedule so it still shows in date-grouped views.
+  function isDischOnly(y) {
+    return !y.date && !y.time && !!(y.dischDate || y.dischTime);
+  }
+  function effDate(y) { return (isDischOnly(y) ? y.dischDate : y.date) || ''; }
+  function effTime(y) { return (isDischOnly(y) ? y.dischTime : y.time) || '00:00'; }
+
   // Shared helper: date → team grouping, cards with times (load view)
   // viewMode: 'ALL' (no role bar) or 'LOAD' (blue LOADING bar on each card)
   function buildDateTeamGroupsHTML(yachts, isArchived, viewMode = 'ALL') {
     const sorted = [...yachts].sort((a, b) => {
-      const da = (a.date || '') + 'T' + (a.time || '00:00');
-      const db = (b.date || '') + 'T' + (b.time || '00:00');
+      const da = effDate(a) + 'T' + effTime(a);
+      const db = effDate(b) + 'T' + effTime(b);
       if (da !== db) return da.localeCompare(db);
       return (a.group || '').localeCompare(b.group || '');
     });
     const dateGroups = sorted.reduce((acc, y) => {
-      const key = y.date || 'No date';
+      const key = effDate(y) || 'No date';
       if (!acc[key]) acc[key] = [];
       acc[key].push(y);
       return acc;
@@ -1414,6 +1422,11 @@
       timeEl = `<span class="yacht-time${hasDT ? '' : ' yacht-time-tbd'}" id="dtime-${esc(y.id)}"
         onclick="${isArchived ? '' : `editDischTime(event,'${esc(y.id)}')`}"
         title="${isArchived ? '' : 'Tap to set discharge time'}">${esc(y.dischTime) || '—'}</span>`;
+    } else if (isDischOnly(y)) {
+      // No load schedule yet — show discharge time (muted, tagged "D")
+      timeEl = `<span class="yacht-time yacht-time-tbd" id="dtime-${esc(y.id)}"
+        onclick="${isArchived ? '' : `editDischTime(event,'${esc(y.id)}')`}"
+        title="Discharge time (no load time set)">${esc(y.dischTime) || '—'}<small style="font-size:9px;margin-left:2px">D</small></span>`;
     } else {
       timeEl = `<span class="yacht-time" id="time-${esc(y.id)}"
         onclick="${isArchived ? '' : `editTime(event,'${esc(y.id)}')`}"
