@@ -892,7 +892,7 @@
           "dischTime": "11:30",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "0227f133d",
@@ -934,7 +934,7 @@
           "dischTime": "13:30",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "87d06a2f5",
@@ -1039,7 +1039,7 @@
           "dischTime": "19:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "930c9a8b7",
@@ -1172,7 +1172,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "c5c8d4be4",
@@ -1256,7 +1256,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "2a2d1b1c3",
@@ -1487,7 +1487,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "a35d8e675",
