@@ -808,7 +808,7 @@
           "dischTime": "09:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "985a177eb",
@@ -829,7 +829,7 @@
           "dischTime": "09:30",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "d35091920",
@@ -871,7 +871,7 @@
           "dischTime": "11:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "9a5403e7b",
