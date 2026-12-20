@@ -1445,7 +1445,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "b8da05397",
@@ -1466,7 +1466,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "2639fa24a",
@@ -1499,8 +1499,8 @@
           "time": "20:00",
           "group": "1",
           "berth": "22",
-          "captain": "DAVE",
-          "phone": "",
+          "captain": "ALLAN",
+          "phone": "44 (780) 268 4438",
           "email": "",
           "dischCaptain": "",
           "dischPhone": "",
@@ -1508,7 +1508,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "7176b9a3f",
