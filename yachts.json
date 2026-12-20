@@ -955,7 +955,7 @@
           "dischTime": "15:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "754247402",
@@ -997,7 +997,7 @@
           "dischTime": "18:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "a445a7b05",
