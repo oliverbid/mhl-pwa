@@ -913,7 +913,7 @@
           "dischTime": "12:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "78107be94",
@@ -976,7 +976,7 @@
           "dischTime": "16:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "dc294cda4",
@@ -1175,27 +1175,6 @@
           "contacted": true
         },
         {
-          "id": "c5c8d4be4",
-          "make": "60' VANDAL MARINE",
-          "name": "VANTA",
-          "loadPort": "PEV",
-          "dischPort": "STT",
-          "date": "2026-12-21",
-          "time": "13:00",
-          "group": "1",
-          "berth": "",
-          "captain": "Captain Mike Leonard",
-          "phone": "+44 7767 116532",
-          "email": "",
-          "dischCaptain": "Captain Mike Leonard",
-          "dischPhone": "+44 7767 116532",
-          "dischDate": "",
-          "dischTime": "",
-          "agent": "",
-          "status": "Scheduled",
-          "contacted": false
-        },
-        {
           "id": "3b660a910",
           "make": "55' SEA RAY",
           "name": "OLYMPIA",
@@ -1298,7 +1277,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "53b02f70d",
@@ -1571,7 +1550,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         }
       ]
     }
