@@ -1307,7 +1307,7 @@
           "loadPort": "PEV",
           "dischPort": "STT",
           "date": "2026-12-22",
-          "time": "08:00",
+          "time": "11:30",
           "group": "1",
           "berth": "",
           "captain": "Captain John Greenwood",
@@ -1318,8 +1318,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": false
+          "status": "updated",
+          "contacted": true
         },
         {
           "id": "b4620423d",
@@ -1340,7 +1340,7 @@
           "dischTime": "",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "3309e7761",
