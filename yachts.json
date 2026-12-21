@@ -955,7 +955,7 @@
           "dischTime": "15:00",
           "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "754247402",
@@ -1154,6 +1154,27 @@
           "contacted": true
         },
         {
+          "id": "a258c4ade",
+          "make": "42' BOSTON WHALER WITH TRAILER",
+          "name": "42' BOSTON WHALER WITH TRAILER",
+          "loadPort": "PEV",
+          "dischPort": "STT",
+          "date": "2026-12-21",
+          "time": "13:00",
+          "group": "1",
+          "berth": "22",
+          "captain": "FESTUS",
+          "phone": "(646) 923 - 4741",
+          "email": "",
+          "dischCaptain": "",
+          "dischPhone": "",
+          "dischDate": "",
+          "dischTime": "",
+          "agent": "",
+          "status": "Scheduled",
+          "contacted": true
+        },
+        {
           "id": "670063ab2",
           "make": "48' VIKING",
           "name": "48' VIKING",
@@ -1265,7 +1286,7 @@
           "loadPort": "PEV",
           "dischPort": "STT",
           "date": "2026-12-21",
-          "time": "18:30",
+          "time": "19:30",
           "group": "1",
           "berth": "22",
           "captain": "LUIS PEREZ",
@@ -1276,29 +1297,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "new-schedule",
-          "contacted": true
-        },
-        {
-          "id": "85ef8f84e",
-          "make": "42' BOSTON WHALER WITH TRAILER",
-          "name": "42' BOSTON WHALER WITH TRAILER",
-          "loadPort": "PEV",
-          "dischPort": "STT",
-          "date": "2026-12-22",
-          "time": "09:00",
-          "group": "1",
-          "berth": "22",
-          "captain": "FESTUS",
-          "phone": "(646) 923 - 4741",
-          "email": "",
-          "dischCaptain": "",
-          "dischPhone": "",
-          "dischDate": "",
-          "dischTime": "",
-          "agent": "",
           "status": "Scheduled",
-          "contacted": false
+          "contacted": true
         },
         {
           "id": "37b43d188",
@@ -1474,7 +1474,7 @@
           "name": "MUNEQUITO",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "time": "17:00",
           "group": "1",
           "berth": "22",
@@ -1486,10 +1486,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": true
         },
         {
           "id": "a25d3b804",
@@ -1497,7 +1495,7 @@
           "name": "T/T LADY VICTORIA",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "time": "18:00",
           "group": "1",
           "berth": "22",
@@ -1509,10 +1507,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": true
         },
         {
           "id": "344f4df07",
@@ -1520,7 +1516,7 @@
           "name": "39' FJORD",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "time": "19:00",
           "group": "1",
           "berth": "22",
@@ -1532,10 +1528,8 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "",
-          "contacted": true,
-          "agentPhone": "",
-          "notes": ""
+          "status": "Scheduled",
+          "contacted": true
         }
       ]
     }
