@@ -1265,7 +1265,7 @@
           "loadPort": "PEV",
           "dischPort": "STT",
           "date": "2026-12-21",
-          "time": "19:30",
+          "time": "18:30",
           "group": "1",
           "berth": "22",
           "captain": "LUIS PEREZ",
@@ -1276,7 +1276,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "new-schedule",
           "contacted": true
         },
         {
@@ -1474,7 +1474,7 @@
           "name": "MUNEQUITO",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-23",
+          "date": "2026-12-22",
           "time": "17:00",
           "group": "1",
           "berth": "22",
@@ -1486,8 +1486,10 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": true
+          "status": "",
+          "contacted": true,
+          "agentPhone": "",
+          "notes": ""
         },
         {
           "id": "a25d3b804",
@@ -1495,7 +1497,7 @@
           "name": "T/T LADY VICTORIA",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-23",
+          "date": "2026-12-22",
           "time": "18:00",
           "group": "1",
           "berth": "22",
@@ -1507,8 +1509,10 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": true
+          "status": "",
+          "contacted": true,
+          "agentPhone": "",
+          "notes": ""
         },
         {
           "id": "344f4df07",
@@ -1516,7 +1520,7 @@
           "name": "39' FJORD",
           "loadPort": "PEV",
           "dischPort": "STT",
-          "date": "2026-12-23",
+          "date": "2026-12-22",
           "time": "19:00",
           "group": "1",
           "berth": "22",
@@ -1528,8 +1532,10 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
-          "contacted": true
+          "status": "",
+          "contacted": true,
+          "agentPhone": "",
+          "notes": ""
         }
       ]
     }
