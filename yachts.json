@@ -23,7 +23,7 @@
           "dischDate": "2026-12-22",
           "dischTime": "09:00",
           "agent": "",
-          "status": "Scheduled",
+          "status": "updated",
           "contacted": true
         },
         {
@@ -366,7 +366,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -387,7 +387,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -408,7 +408,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -429,7 +429,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -450,7 +450,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -471,7 +471,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -492,7 +492,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
@@ -513,7 +513,7 @@
           "dischDate": "",
           "dischTime": "",
           "agent": "",
-          "status": "Scheduled",
+          "status": "loaded",
           "contacted": true
         },
         {
